@@ -88,3 +88,69 @@ Status: Online 🎮
 </div>
 
 ---
+
+---
+
+## 🌸 ANIME DEVELOPER CORNER
+
+<div align="center">
+
+### 💜 Coding companion
+
+<img src="https://github.com/Anmol-Baranwal/Cool-GIFs-For-GitHub/assets/74038190/85cb9521-97c0-4a65-9358-7db8099fac7f" width="420" />
+
+### 🎧 Late night coding vibes
+
+<img src="https://media.giphy.com/media/26BRzozg4TCBXv6QU/giphy.gif" width="350" />
+
+### 🐱 Debugging with my little companion
+
+<img src="https://media.giphy.com/media/JIX9t2j0ZTN9S/giphy.gif" width="350" />
+
+</div>
+
+---
+
+## 🌧️ COZY GAMING WORLD
+
+<div align="center">
+
+### Pixel art adventures
+
+<img src="https://github.com/user-attachments/assets/4b2e233b-d247-4076-9850-17e16f9a6862" width="420" />
+
+### Autumn pixel world
+
+<img src="https://github.com/user-attachments/assets/82eb3cb7-5258-41e2-a736-0aeee5b7fd3a" width="420" />
+
+### Retro gaming energy
+
+<img src="https://github.com/user-attachments/assets/db1f70a4-c525-4e6f-b55e-ac8fe4e991b8" width="420" />
+
+</div>
+
+---
+
+## 🕹️ MY GAME DEVELOPMENT DREAMS
+
+<div align="center">
+
+| 2D GAME DEVELOPMENT | 3D GAME DEVELOPMENT |
+|---|---|
+| Pixel art worlds | Immersive environments |
+| Retro adventures | Interactive experiences |
+| Creative animations | Beautiful game scenes |
+
+<img src="https://skillicons.dev/icons?i=godot,unity,unreal,blender&theme=dark" />
+
+</div>
+
+---
+
+<div align="center">
+
+### 💜 Thanks for entering my little gaming universe.
+
+`MATT.exe — STILL LOADING...`
+
+</div>
