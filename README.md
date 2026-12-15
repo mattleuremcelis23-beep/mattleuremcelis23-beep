@@ -71,11 +71,11 @@ Status: Online 🎮
 
 ---
 
-## 🌸 ANIME DEVELOPER CORNER
+## IDK
 
 <div align="center">
 
-### 💜 DARK GODDESS RONOVA
+### HEH
 
 <img src="https://github.com/mattleuremcelis23-beep/mattleuremcelis23-beep/raw/refs/heads/main/ronova.gif" width="420" alt="Dark Goddess Ronova animated artwork" />
 
@@ -93,17 +93,17 @@ Status: Online 🎮
 
 <br/>
 
-*Coding in another dimension... 💜*
+*DESIGN OKAY?*
 
 </div>
 
 ---
 
-## 🌧️ COZY GAMING WORLD
+## 🌧️ COZY 
 
 <div align="center">
 
-### 👾 Pixel Art Adventures
+### 👾 Pixel Art s
 
 <img src="https://github.com/user-attachments/assets/4b2e233b-d247-4076-9850-17e16f9a6862" width="420" alt="Pixel art world" />
 
@@ -111,7 +111,7 @@ Status: Online 🎮
 
 <img src="https://github.com/user-attachments/assets/82eb3cb7-5258-41e2-a736-0aeee5b7fd3a" width="420" alt="Autumn pixel world" />
 
-### 🎮 Retro Gaming Energy
+### 🎮 Retro Gaming 
 
 <img src="https://github.com/user-attachments/assets/db1f70a4-c525-4e6f-b55e-ac8fe4e991b8" width="420" alt="Retro gaming animation" />
 
