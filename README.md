@@ -91,13 +91,15 @@ Status: Online 🎮
 
 ---
 
-## 🌸 ANIME DEVELOPER CORNER
+## ANIME DEVELOPER CORNER
 
 <div align="center">
 
-### 💜 Coding companion
+UHH
 
-<img src="https://github.com/Anmol-Baranwal/Cool-GIFs-For-GitHub/assets/74038190/85cb9521-97c0-4a65-9358-7db8099fac7f" width="420" />
+<div align="center">
+
+<img src="./ronova.gif" width="420" alt="Dark Goddess Ronova animated artwork" />
 
 ### 🎧 Late night coding vibes
 
