@@ -46,3 +46,45 @@ Status: Online 🎮
 <img src="https://capsule-render.vercel.app/api?type=soft&color=0:240046,100:7B2CBF&height=60&section=header&text=MORE%20THAN%20JUST%20CODE&fontColor=FFFFFF&fontSize=20" />
 
 </div>
+
+---
+
+## 🌙 MY COZY GAMING CORNER
+
+<div align="center">
+
+### 💜 Late Night Coding Sessions
+
+<img src="https://media.giphy.com/media/LmNwrBhejkK9EFP504/giphy.gif" width="380" alt="Cozy anime study girl" />
+
+<br/>
+
+### 🌧️ Just vibing, coding, and enjoying the night
+
+<img src="https://media.giphy.com/media/3o7aD2saalBwwftBIY/giphy.gif" width="380" alt="Rainy anime atmosphere" />
+
+<br/>
+
+*No bugs, no deadlines, just vibes...*
+
+</div>
+
+---
+
+## 🎮 2D & 3D GAME WORLDS
+
+<div align="center">
+
+### 👾 2D PIXEL ART
+
+<img src="https://github.com/user-attachments/assets/82eb3cb7-5258-41e2-a736-0aeee5b7fd3a" width="420" alt="Pixel art animation" />
+
+### 🌌 3D GAME DEVELOPMENT
+
+<img src="https://skillicons.dev/icons?i=unity,unreal,godot,blender&theme=dark" />
+
+*Dreaming of building my own little worlds.*
+
+</div>
+
+---
